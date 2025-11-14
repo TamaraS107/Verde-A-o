@@ -1,0 +1,152 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #66bb6a;
+  height: 10vh;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center h2;
+  align-items-display: block;
+  align-items-display: inline;
+  align-items-display: inline-block;
+  align-items-width: 40%;
+  align-items-padding-left: 160px;
+  align-items-margin-top: 40px;
+  /* O nav também é block por padrão, então muda o comportamento */
+}
+header nav {
+  display: block;
+  display: inline;
+  width: 40%;
+  display: inline-block;
+  text-align: end;
+}
+header nav a {
+  margin-left: 40px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.background {
+  height: 60vh;
+  background-image: url("./assets/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 180px;
+}
+.background h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  font-family: "Sansita Swashed", sans-serif;
+}
+.background p {
+  font-size: 2rem;
+  width: 80%;
+  margin-bottom: 20px;
+  margin-left: 100px;
+}
+.background button {
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+}
+
+.cards {
+  background-color: #f1f8e9;
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  border-radius: 20px 20px;
+}
+
+h3 {
+  margin-top: 20px;
+  font-size: 1.75rem;
+}
+
+p {
+  margin-top: 20px;
+}
+
+button {
+  margin-top: 30px;
+  padding: 10px;
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  border-radius: 20px;
+}
+
+.formulario {
+  background-color: #f1f8e9;
+  text-align: center;
+  padding: 50px 0;
+}
+.formulario h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+.formulario input,
+.formulario textarea {
+  width: 40%;
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.formulario button {
+  margin-top: 20px;
+  padding: 15px 30px;
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  border-radius: 30px;
+}
+
+footer {
+  background-color: #66bb6a;
+  height: 10vh;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.background {
+  height: auto;
+  padding: 3rem 2%;
+}
+.background h1 {
+  font-size: 2.5rem;
+}
+.background p {
+  font-size: 1rem;
+}
+
+.cards {
+  flex-direction: column;
+  align-items: center;
+}
+
+.formulario .inputs {
+  width: 100%;
+}/*# sourceMappingURL=style.css.map */
